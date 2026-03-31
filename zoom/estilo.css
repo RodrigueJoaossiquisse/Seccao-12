@@ -1,0 +1,49 @@
+header{
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+}
+
+nav{
+    flex-grow: 1;
+   }
+
+   nav ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+   }
+
+   ul{
+    display: flex;
+    padding: 1opx;
+   }
+
+   ul a:link, a:visited{
+    padding: 10px;
+    text-decoration: none;
+    color: #484848;
+
+   }
+   ul :hover{
+    color: #0b5cff;
+   }
+   .botao{
+    text-decoration: none;
+    color:#0b5cff ;
+    border: 2px solid #0b5cff;
+    border-radius: 25px;
+    padding: 5px 20px;
+   }
+   .botao:hover{
+    background:#8c95a8 ;
+   }
+
+    .botao.destaque {
+    color: white;
+    background:#0b5cff ;
+   }
+
+.botao.destaque:hover {
+    background:#0b5cff ;
+   }
